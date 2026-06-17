@@ -117,3 +117,20 @@ Tutorial 13のハンズオンでは、主に以下のファイルを編集・作
 ### APIテストツール
 
 本カリキュラムでは、VSCode拡張機能の **Thunder Client** を使用して動作確認を行います。
+
+## COACHTECH 教材 Tutorial 11-2 成果物
+COACHTECH 教材 Tutorial 11-2「タスク管理APIのCRUD実装」で作成した成果物です。
+Laravelを用いて、タスクの取得・作成・更新・削除を行う本格的なREST API（CRUD機能）を実装しました。
+
+## 使用技術
+- PHP 8.x
+- Laravel 10.x
+- REST API（CRUD）
+- API Resources、FormRequest（バリデーション）
+
+### 動作確認したAPIルート
+- `GET    /api/tasks` （タスク一覧取得：200）
+- `POST   /api/tasks` （タスク新規作成：201 / バリデーションエラー：422）
+- `GET    /api/tasks/{id}` （タスク詳細取得：200 / 存在しない場合：404）
+- `PUT    /api/tasks/{id}` （タスク情報更新：200）
+- `DELETE /api/tasks/{id}` （タスク削除：204）
